@@ -1,8 +1,6 @@
 TODO list
 
-* Not currently possible to add new files to REC entries
-
-* Create PDO page where PDOS can be mapped from other open devices to form a complete network map. This also requires a Node ID to be specified for each device
+* Show list of possible RX PDOs based on what else is configured with in the overall network being setup, by looking at all the other devices TX PDOs display these so that a user can easily see the relationships between COBid, devices and mappings
 
 * Fix/create new unit tests to validate stuff
 
