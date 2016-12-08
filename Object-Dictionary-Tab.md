@@ -47,7 +47,7 @@ After you are happy press "Create", or "Cancel" to quit this screen
 
 After clicking on an object from one of the 3 lists you will see the object details view
 
-[ODDetails.png](https://github.com/robincornelius/libedssharp/blob/master/Images/ODDetails.png)
+![Object Dictionary details](https://github.com/robincornelius/libedssharp/blob/master/Images/ODDetails.png)
 
 This view shows all the avaiable subindexs of a particular Object Dictionary entry. If the object is a simple VAR then only one line will be shown. 
 
