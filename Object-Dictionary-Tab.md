@@ -5,6 +5,8 @@ There are 3 main groups of entries :-
 * Optional Objects
 * Manufacturer Objects
 
+![OD List](https://github.com/robincornelius/libedssharp/blob/master/Images/ODList.png)
+
 Compulsory objects are the required objects for a CanOpen node to function. This usually contains 3 items for index 0x1000,0x1001 and 0x1018.
 
 Optional objects are objects that are specific to one or more CanOpen profiles. As a minimum the DS301 profile is usually implemented. This provides the data needed for EMCY messages, Heartbeat and guarding messages, SDO parameters and RX and TX PDO mappings and setup.
