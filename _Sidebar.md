@@ -1,4 +1,4 @@
 # Index
-[Device Info Tab](https://github.com/robincornelius/libedssharp/wiki/Device-Info-Tab)
-[Object Dictionary Tab](https://github.com/robincornelius/libedssharp/wiki/Object-Dictionary-Tab)
-[PDO Mappings Tab](https://github.com/robincornelius/libedssharp/wiki/PDO-Mappings-Tab)
+* [Device Info Tab](https://github.com/robincornelius/libedssharp/wiki/Device-Info-Tab)
+* [Object Dictionary Tab](https://github.com/robincornelius/libedssharp/wiki/Object-Dictionary-Tab)
+* [PDO Mappings Tab](https://github.com/robincornelius/libedssharp/wiki/PDO-Mappings-Tab)
