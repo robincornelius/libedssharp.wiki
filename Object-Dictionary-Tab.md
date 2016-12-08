@@ -57,6 +57,8 @@ If you click on any of the entries in the details view the full results will be 
 
 ## Object Details view
 
+![Object details editor](https://github.com/robincornelius/libedssharp/blob/master/Images/ODDetailsEdit.png)
+
 * The object details view shows and allows editing of all the details of the index or subindex.
 
 * You may not change object type, if this is required please delete and readd a new object.
