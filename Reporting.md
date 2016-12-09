@@ -16,4 +16,9 @@ The report consists of a number of tables :-
 
 Firstly the communication parameters are shown for each PDO in a table. Next the table start with the sender on the left. Then details of the message, the involved objects and the sizes. On the right another table with possibly multiple rows shows the configured receivers for this PDO
 
+### HTML
+
+The reports are generated in a plain html and the supplied style.css can be used to customise the style. The report window also allows saving and printing of the report 
+
+
 
