@@ -1,6 +1,7 @@
 # Index
 * [Getting started](https://github.com/robincornelius/libedssharp/wiki/Getting-started)
 * [Exporting to CanOpenNode](https://github.com/robincornelius/libedssharp/wiki/Exporting-to-CanOpenNode)
+* [Reporting](https://github.com/robincornelius/libedssharp/wiki/Reporting)
 
 ### Program Tabs
 
